@@ -1,2 +1,2 @@
-# Hajgazerani-scinse-game
+index.html
 بازی علوم کلاس ششم 
